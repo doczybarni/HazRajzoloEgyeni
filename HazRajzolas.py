@@ -1,10 +1,14 @@
 import turtle
 
-i=0
+
 turtle.color("green")
 
+i=0
 #negyzet
 while i<4:
     turtle.forward(100)
-    turtle.left(90)
+    turtle.right(90)
+    i+=1
+
+turtle.done()
 
